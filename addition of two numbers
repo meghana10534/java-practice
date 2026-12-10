@@ -1,0 +1,17 @@
+public class Addition {
+    
+    // Method to add two numbers passed as arguments
+    public static int add(int num1, int num2) {
+        return num1 + num2;
+    }
+
+    public static void main(String[] args) {
+        // Pre-defined values are passed directly, no runtime input required
+        int a = 10;
+        int b = 20;
+        
+        int result = add(a, b);
+        
+        System.out.println("The sum is: " + result);
+    }
+}
